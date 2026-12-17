@@ -3,8 +3,8 @@ name: 名駅院 GBP投稿
 on:
   schedule:
     # cron は UTC。JST = UTC+9。
-    # 月曜 08:00 JST = 日曜 23:00 UTC（週1本）
-    - cron: '0 23 * * 0'
+    # 月曜 08:00 JST = 日曜 23:00 UTC ／ 木曜 08:00 JST = 水曜 23:00 UTC（週2本）
+    - cron: '0 23 * * 0,3'
   workflow_dispatch:
     inputs:
       count:
